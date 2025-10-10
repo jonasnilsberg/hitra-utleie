@@ -33,10 +33,10 @@ function AboutUs() {
           </div>
         </div>
         <div className="lg:pr-4">
-          <div className="relative overflow-hidden rounded-3xl px-6 pt-64 pb-9 shadow-2xl sm:px-12 lg:max-w-lg lg:px-8 lg:pb-8 xl:px-10 xl:pb-10">
+          <div className="relative overflow-hidden rounded-3xl px-6 pt-64 pb-9 sm:px-12 lg:max-w-lg lg:px-8 lg:pb-8 xl:px-10 xl:pb-10">
             <img
               alt=""
-              src="/om-oss-stock.jpg"
+              src="/Logo.svg"
               className="absolute inset-0 size-full rounded-3xl object-cover"
             />
           </div>
