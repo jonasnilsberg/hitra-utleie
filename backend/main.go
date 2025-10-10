@@ -97,7 +97,7 @@ func main() {
 		equipmentLink := fmt.Sprintf("https://hitrautleie.no/kategorier/%s/utstyr/%s", equipment.CategoryTitle, equipment.Id)
 
 		params := &resend.SendEmailRequest{
-			From: "Hitra Utleie AS <post@hitrautleie.no>",
+			From: "Hitra Utleie AS <post@mail.hitrautleie.no>",
 			To:   []string{"post@hitrautleie.no", "jonas.refsnes@gmail.com"},
 			Html: fmt.Sprintf(`
 			<strong>Ny interessemelding om leie av <a href="%s">%s</a></strong>
