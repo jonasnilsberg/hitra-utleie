@@ -98,7 +98,7 @@ func main() {
 
 		params := &resend.SendEmailRequest{
 			From: "Hitra Utleie AS <post@mail.hitrautleie.no>",
-			To:   []string{"post@hitrautleie.no", "jonas.refsnes@gmail.com"},
+			To:   []string{"post@hitrautleie.no"},
 			Html: fmt.Sprintf(`
 			<strong>Ny interessemelding om leie av <a href="%s">%s</a></strong>
 				<p>Kontakt:<p/>
