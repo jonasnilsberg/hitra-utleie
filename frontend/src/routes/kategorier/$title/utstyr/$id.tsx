@@ -74,18 +74,6 @@ function Equipment() {
                 </Link>
               </div>
             </li>
-            <li>
-              <div className="flex items-center">
-                <ChevronRightIcon aria-hidden="true" className="size-5 shrink-0 text-gray-400" />
-                <Link
-                  to={'/kategorier'}
-                  aria-current={'page'}
-                  className="ml-4 text-sm font-medium text-gray-900 hover:text-gray-700"
-                >
-                  {equipment.title}
-                </Link>
-              </div>
-            </li>
           </ol>
         </nav>
         <div className="lg:grid lg:grid-cols-2 lg:items-start lg:gap-x-8 py-8">
