@@ -1,6 +1,7 @@
 import { Link, createFileRoute } from '@tanstack/react-router'
 import TypeWriter from 'typewriter-effect'
 import pb from '../pocketbase'
+import { EnvelopeIcon, PhoneIcon } from '@heroicons/react/24/outline'
 
 export const Route = createFileRoute('/')({
   component: Homepage,
@@ -25,6 +26,30 @@ function Homepage() {
                 Hitra Utleie AS tilbyr leie av maskiner og utstyr til
                 profesjonelle aktører i byggebransjen og til privatmarkedet
               </p>
+              <div className="max-w-[200px] mx-auto mt-6">
+                <div className="flex gap-x-4 font-mono">
+                  <dt className="flex-none">
+                    <span className="sr-only">Telephone</span>
+                    <PhoneIcon aria-hidden="true" className="h-7 w-6 text-gray-400" />
+                  </dt>
+                  <dd>
+                    <a href="tel:+47 954 96 417" className="hover:text-gray-900">
+                      +47 954 96 417
+                    </a>
+                  </dd>
+                </div>
+                <div className="flex gap-x-4">
+                  <dt className="flex-none">
+                    <span className="sr-only">Email</span>
+                    <EnvelopeIcon aria-hidden="true" className="h-7 w-6 text-gray-400" />
+                  </dt>
+                  <dd>
+                    <a href="mailto:post@hitrautleie.no" className="hover:text-gray-900">
+                      post@hitrautleie.no
+                    </a>
+                  </dd>
+                </div>
+              </div>
             </div>
             <div className="flex justify-center mt-12">
               <Link
